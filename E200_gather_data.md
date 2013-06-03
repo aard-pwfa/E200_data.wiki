@@ -1,0 +1,1 @@
+If you're on facet-srv20, this should work completely.  If you're anywhere else, the code won't know how to handle image paths that don't have /nas in the root.
